@@ -26,7 +26,7 @@ Votre DAG vient d'être créé, il est en pause. Vous l'activez le **mercredi 2 
 (heure de Paris). Quelles exécutions le scheduler lance-t-il aussitôt ? Donnez leur `logical_date` et le jour d'export
 que chacune traite. Quand aura lieu l'exécution suivante ?
 
-Réponse :
+Réponse : Le scheduler lance aussitôt deux exécutions, l'une après l'autre : logical_date 01/12 à 05 h 45 (export du 30/11) et 02/12 à 05 h 45 (export du 01/12). La suivante aura lieu le 03/12 à 05 h 45 (export du 02/12)
 
 ## B-2 · Rejouer un jour
 
@@ -34,8 +34,8 @@ Vous avez rejoué l'export du **mercredi 2 décembre** après les cinq jours. Qu
 dans l'index, et comment votre tâche `indexer` l'évite-t-elle ? Pourquoi les exécutions ne doivent-elles pas tourner
 en parallèle ?
 
-Réponse :
-
+Réponse : Rejouer le 2 décembre aurait pu réintroduire dans l'index des documents remplacés les jours suivants, ou créer des doublons. indexer l'évite en utilisant l'identifiant du document comme _id et en excluant puis supprimant les documents remplacés connus. Après le rejeu, l'index contient toujours 419 documents. Les exécutions ne doivent pas tourner en parallèle, car un remplacement pourrait être traité avant l'original, qui resterait alors dans l'index 
+ 
 ## C-1 · Lire les résultats
 
 (a) Votre analyseur `fr_medical` transforme « L'exacerbation de la bronchopneumopathie a été traitée » en une liste de termes (clé `analyse` de
