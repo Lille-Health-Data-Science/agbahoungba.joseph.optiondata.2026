@@ -42,7 +42,10 @@ Réponse : Rejouer le 2 décembre aurait pu réintroduire dans l'index des docum
 `rendu/reponses.json`). Expliquez ce qui est arrivé à chaque mot, filtre par filtre.
 (b) Expliquez l'écart entre `q4_brut` et `q4_fr`, puis pourquoi `q1` est plus grand que `q2`.
 
-Réponse :
+Réponse : (a) : L'élision retire L', les minuscules uniformisent la casse, les mots vides suppriment de et la, asciifolding retire les accents (été → ete), puis la racinisation donne exacerb, bronchopneumopath et trait. a et ete sont conservés.
+(b) q4_brut = 30, q4_fr = 237 : cr_brut ne trouve que les textes contenant « AVC ». Dans cr_avc, les synonymes cherchent aussi « accident vasculaire cérébral » et « infarctus cérébral ».
+q1 = 148 > q2 = 36 : match accepte au moins un des mots (un « accident » quelconque suffit), alors que match_phrase exige les trois, côte à côte et dans l'ordre.
+
 
 ## D-1 · Regard critique
 
