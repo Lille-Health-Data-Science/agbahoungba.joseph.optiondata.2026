@@ -54,4 +54,12 @@ phrase en cause. (b) Donnez-en un que EDS-NLP classe mal, si vous en trouvez un,
 (c) En cinq lignes : que vérifieriez-vous avant d'utiliser cette cohorte dans une étude, et quelles précautions
 imposeraient des données de santé réelles ?
 
-Réponse :
+Réponse :(a) Le mot-clé compte CR13797 à tort. Le compte rendu dit « Absence d'accident vasculaire cérébral » : la maladie est bien écrite, mais justement pour dire que le patient ne l'a pas.
+
+(b) EDS-NLP se trompe sur CR35087 : il le classe comme affirmé alors que le médecin répond non. La phrase est « Infarctus cérébral à éliminer ». On voit que le médecin a un doute et veut vérifier, mais l'outil n'a pas compris cette tournure.
+
+(c) Avant d'utiliser cette cohorte, je ferais relire plus de 40 comptes rendus, idéalement par deux médecins.
+Je regarderais de près les erreurs, surtout les phrases qui expriment un doute.
+Je chercherais aussi pourquoi 18 patients sur 46 n'ont aucun diagnostic codé.
+Avec de vraies données, il faudrait respecter le RGPD et les règles de la CNIL, informer les patients et pseudonymiser.
+Les données devraient être hébergées de façon sécurisée, avec des accès limités et tracés.
